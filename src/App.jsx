@@ -196,13 +196,23 @@ function App() {
               </motion.div>
             </motion.div>
 
-            <div className="hero-visual" aria-label="Profile card for Sakshee Gupta">
+            <div className="hero-visual" aria-label="Developer-themed profile card for Sakshee Gupta">
               <motion.div className="orbit orbit-a" aria-hidden="true" animate={{ rotate: 360 }} transition={{ duration: 50, repeat: Infinity, ease: 'linear' }} />
               <motion.div className="orbit orbit-b" aria-hidden="true" animate={{ rotate: -360 }} transition={{ duration: 65, repeat: Infinity, ease: 'linear' }} />
               <motion.div className="profile-card" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.35 }}>
-                <div className="profile-top"><span>DEVELOPER / 001</span><span className="profile-live">● CURIOUS</span></div>
-                <div className="avatar-placeholder">
-                  <img className="profile-photo" src="/Professional.jpeg" alt="Sakshee Gupta" />
+                <div className="profile-top"><span>DEVELOPER / 001</span><span className="profile-live">● AVAILABLE</span></div>
+                <div className="developer-art" aria-hidden="true">
+                  <span className="tech-node tech-python">Py</span>
+                  <span className="tech-node tech-react">R</span>
+                  <span className="tech-node tech-nodejs">JS</span>
+                  <span className="tech-node tech-database">DB</span>
+                  <span className="art-spark art-spark-one" />
+                  <span className="art-spark art-spark-two" />
+                  <div className="tech-platform" />
+                  <div className="art-laptop">
+                    <div className="laptop-screen"><Code2 size={34} /><span>BUILD / CREATE</span></div>
+                    <div className="laptop-base"><span /></div>
+                  </div>
                 </div>
                 <p className="profile-name">Sakshee Gupta</p>
                 <p className="profile-role">CSE · Artificial Intelligence &amp; Machine Learning</p>
