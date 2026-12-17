@@ -103,8 +103,8 @@ button { font: inherit; }
 .tech-node { position: absolute; z-index: 3; width: 31px; height: 31px; display: grid; place-items: center; border: 1px solid #ffffff70; border-radius: 9px; background: linear-gradient(145deg, #ffffff20, #282342c9 62%, #11111dd9); box-shadow: 0 5px 16px #0008, 0 0 14px #9673ff58, inset 0 1px 0 #ffffff36; backdrop-filter: blur(8px); font: 700 10px Manrope, sans-serif; }
 .tech-python { top: 25px; left: calc(50% - 103px); color: #ffd35c; }
 .tech-react { top: 21px; right: calc(50% - 103px); color: #61dafb; }
-.tech-nodejs { top: 78px; left: calc(50% - 123px); color: #80d75b; }
-.tech-database { top: 78px; right: calc(50% - 123px); color: #73d5a5; }
+.tech-nodejs { top: 78px; left: clamp(8px, calc(50% - 123px), 30px); color: #80d75b; }
+.tech-database { top: 78px; right: clamp(8px, calc(50% - 123px), 30px); color: #73d5a5; }
 .art-spark { position: absolute; z-index: 1; width: 5px; height: 5px; border-radius: 50%; background: #b79bff; box-shadow: 0 0 10px 3px #8f6affaa; }
 .art-spark-one { top: 36px; left: 32%; }
 .art-spark-two { top: 92px; right: 27%; width: 4px; height: 4px; background: #70d7ff; box-shadow: 0 0 9px 3px #70d7ffaa; }
@@ -249,8 +249,8 @@ button { font: inherit; }
   .hero h1 { font-size: 51px; letter-spacing: -3.4px; }
   .hero h2 { font-size: 16px; }
   .hero-description { font-size: 13px; }
-  .hero-visual { height: 350px; }
-  .profile-card { width: min(305px, 82%); }
+  .hero-visual { height: 390px; }
+  .profile-card { width: min(320px, 100%); }
   .developer-art { height: 142px; }
   .chip-code { left: -2px; top: 44px; }
   .chip-ai { right: -2px; bottom: 34px; }
