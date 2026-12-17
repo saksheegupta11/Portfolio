@@ -196,14 +196,16 @@ function App() {
               </motion.div>
             </motion.div>
 
-            <div className="hero-visual" aria-label="Abstract developer-themed profile graphic">
+            <div className="hero-visual" aria-label="Profile card for Sakshee Gupta">
               <motion.div className="orbit orbit-a" aria-hidden="true" animate={{ rotate: 360 }} transition={{ duration: 50, repeat: Infinity, ease: 'linear' }} />
               <motion.div className="orbit orbit-b" aria-hidden="true" animate={{ rotate: -360 }} transition={{ duration: 65, repeat: Infinity, ease: 'linear' }} />
               <motion.div className="profile-card" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.35 }}>
                 <div className="profile-top"><span>DEVELOPER / 001</span><span className="profile-live">● CURIOUS</span></div>
-                <div className="avatar-placeholder" aria-hidden="true"><Code2 size={54} strokeWidth={1.3} /></div>
+                <div className="avatar-placeholder">
+                  <img className="profile-photo" src="/Professional.jpeg" alt="Sakshee Gupta" />
+                </div>
                 <p className="profile-name">Sakshee Gupta</p>
-                <p className="profile-role">CSE · Artificial Intelligence &amp; ML</p>
+                <p className="profile-role">CSE · Artificial Intelligence &amp; Machine Learning</p>
                 <div className="profile-tags"><span>Software</span><span>Full Stack</span><span>AI &amp; ML</span></div>
                 <div className="profile-bottom"><span>INDORE, INDIA</span><span>B.TECH · 2023–2027</span></div>
               </motion.div>
